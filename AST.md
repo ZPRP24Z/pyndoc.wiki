@@ -1,4 +1,3 @@
-# Pandoc AST
 Pandoc's AST is a representation used as a tool for conversion of markup languages.
 
 As the AST is not well documented on Pandoc's side, this document will attempt to break down its notation to make it easier to understand.
