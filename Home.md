@@ -1,1 +1,8 @@
 # Welcome to the pyndoc wiki!
+
+*Pyndoc* is a work-in-progress alternative to [Pandoc](https://github.com/jgm/pandoc/) written entirely in `Python`.
+The goal of the project is to make it at least somewhat compatible with Pandoc, by implementing Pandoc's AST representation and parser.
+
+## Index
+
+* [AST](AST.md)
