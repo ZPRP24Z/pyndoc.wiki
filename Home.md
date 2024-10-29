@@ -5,4 +5,4 @@ The goal of the project is to make it at least somewhat compatible with Pandoc, 
 
 ## Index
 
-* [AST](AST.md)
+* [AST](https://github.com/ZPRP24Z/pyndoc/wiki/AST)
