@@ -6,3 +6,4 @@ The goal of the project is to make it at least somewhat compatible with Pandoc, 
 ## Index
 
 * [AST](https://github.com/ZPRP24Z/pyndoc/wiki/AST)
+* [Design Proposal](https://github.com/ZPRP24Z/pyndoc/wiki/Design-Proposal)
