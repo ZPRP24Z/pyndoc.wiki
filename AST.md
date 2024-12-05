@@ -181,32 +181,24 @@ BulletList
 Markdown bullet list consists of bullet list markers(`-`, `+`, or `*`), and can be nested.
 Example:
 ```
+bullet list
+
 - item x
 - item y
 	- nested item
 - item z
 ```
-About Pandoc conversion to AST:
-It works fine untill the items in a bullet list are nested. When nesting occurs the nested item is not read correctly, instead it is treated as a part of previous list item. Example:
-The list from above is read to Pandoc as:
+
 ```
-[ BulletList
+[ Para [ Str "bullet" , Space , Str "list" ]
+, BulletList
     [ [ Plain [ Str "item" , Space , Str "x" ] ]
-    , [ Plain
-          [ Str "item"
-          , Space
-          , Str "y"
-          , SoftBreak
-          , Str "-"
-          , Space
-          , Str "nested"
-          , Space
-          , Str "item"
-          ]
+    , [ Plain [ Str "item" , Space , Str "y" ]
+      , BulletList
+          [ [ Plain [ Str "nested" , Space , Str "item" ] ] ]
       ]
     , [ Plain [ Str "item" , Space , Str "z" ] ]
     ]
-]
-```  
-This reveals a potential improvement area.
+
+```
 
